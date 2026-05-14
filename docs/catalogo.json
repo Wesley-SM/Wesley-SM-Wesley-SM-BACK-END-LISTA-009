@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "titulo": "Rust",
+    "estudio": "Facepunch Studios",
+    "anoLancamento": 2013,
+    "preco": 103.49,
+    "categorias": ["Survival", "Crafting", "Open World"]
+  },
+  {
+    "id": 2,
+    "titulo": "Farming Simulator 22",
+    "estudio": "Giants Software",
+    "anoLancamento": 2021,
+    "preco": 159.00,
+    "categorias": ["Simulation", "Agriculture"]
+  },
+  {
+    "id": 3,
+    "titulo": "Arma Reforger",
+    "estudio": "Bohemia Interactive",
+    "anoLancamento": 2022,
+    "preco": 89.99,
+    "categorias": ["Military Simulation", "Tactical"]
+  }
+]
